@@ -4,11 +4,11 @@ title: ""
 permalink: /
 feature_image: "/music-genre-classification/assets/header.avif"
 feature_text: |
-  # Decoding the Beat
-
-  Can Machine Learning Recognize Music Genres?
-
-  A Spotify Data Science Project
+  <div style="background: rgba(20, 17, 14, 0.65); padding: 35px; border-radius: 12px;">
+    <h1 style="color: #FFF4E0;">Decoding the Beat</h1>
+    <p style="color: #FFF4E0;">Can Machine Learning Recognize Music Genres?</p>
+    <p style="color: #E8C79A;">A Spotify Data Science Project</p>
+  </div>
 ---
 
 **By Angelina Tran**
