@@ -1,3 +1,13 @@
+---
+layout: page
+title: "Decoding the Beat"
+feature_image: "/music-genre-classification/assets/header.jpg"
+feature_text: |
+  # Decoding the Beat
+  Can Machine Learning Recognize Music Genres?
+
+  A Spotify Data Science Project
+---
 **By Angelina Tran**
 
 ## Introduction
