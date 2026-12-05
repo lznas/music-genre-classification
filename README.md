@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Decoding the Beat"
+title: ""
 permalink: /
-feature_image: "/music-genre-classification/assets/header.jpg"
+feature_image: "/music-genre-classification/assets/header.avif"
 feature_text: |
   # Decoding the Beat
 
