@@ -1,8 +1,15 @@
-remote_theme: pages-themes/midnight@v0.2.0
+remote_theme: daviddarnes/alembic@main
 
 plugins:
   - jekyll-remote-theme
 
 title: "Decoding the Beat"
 description: "Can Machine Learning Recognize Music Genres?"
-show_downloads: false
+
+navigation_header:
+  - title: Home
+    url: /
+
+navigation_footer:
+  - title: GitHub
+    url: https://github.com/lznas/music-genre-classification
